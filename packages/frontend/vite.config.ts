@@ -23,9 +23,10 @@ export default defineConfig({
     alias: {
       '@': path.resolve(__dirname, './src'),
       '@shared': path.resolve(__dirname, '../shared/src'),
+      '@nexorasim/shared': path.resolve(__dirname, '../shared/src'),
     },
   },
   optimizeDeps: {
-    exclude: ['lucide-react'],
+    exclude: ['lucide-react', '@nexorasim/shared'],
   },
 });

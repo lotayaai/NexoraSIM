@@ -2,13 +2,11 @@
   "name": "nexorasim-platform",
   "version": "1.0.0",
   "description": "Enterprise eSIM Management Platform - NexoraSIM",
+  "type": "module",
   "private": true,
   "workspaces": [
     "packages/backend",
     "packages/frontend",
-    "packages/admin-dashboard",
-    "packages/reseller-dashboard",
-    "packages/user-dashboard",
     "packages/shared"
   ],
   "scripts": {
@@ -19,10 +17,7 @@
     "lint": "npm run lint --workspaces",
     "typecheck": "npm run typecheck --workspaces",
     "backend:dev": "npm run dev --workspace=packages/backend",
-    "frontend:dev": "npm run dev --workspace=packages/frontend",
-    "admin:dev": "npm run dev --workspace=packages/admin-dashboard",
-    "reseller:dev": "npm run dev --workspace=packages/reseller-dashboard",
-    "user:dev": "npm run dev --workspace=packages/user-dashboard"
+    "frontend:dev": "npm run dev --workspace=packages/frontend"
   },
   "engines": {
     "node": ">=18.0.0",
